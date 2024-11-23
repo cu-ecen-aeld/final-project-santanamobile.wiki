@@ -80,4 +80,4 @@ This project is hosted at [final-project-santanamobile](https://github.com/cu-ec
 
 # Schedule Page
 
-Project schedule can be found here
+Project schedule can be found [here](https://github.com/cu-ecen-aeld/final-project-santanamobile/wiki/Final-Project-Assignment-Schedule)
