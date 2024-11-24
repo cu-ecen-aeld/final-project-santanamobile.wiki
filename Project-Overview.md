@@ -1,18 +1,30 @@
 # Overview
 
-This page provide's an overview of **santanamobile** contribution to the AESD Final Project 
+This page provide's an overview of **santanamobile** contribution to the AESD Final Project, i will call this project as **BeagleNAS**.
 
 The primary goal of this project is to deploy a simple NAS (Network Attached Storage) using an SanCloud BeagleBone with the buildroot. This project aims to enhance skills in embedded software development.
 
+This NAS will support sharing USB Disks (pendrive, external HDD) with the filesystems bellow:
+
+- ext2/ext3/ext4
+- fat/vfat
+- NTFS
+
+Sharing protocols:
+
+- SMB/CIFS
+- NFS
+- DLNA
+
 # Target Build System
 
-**[Buildroot](https://buildroot.org/)**: The chosen build system for this project is Buildroot. Buildroot is a powerful tool that simplifies the process of creating custom Linux systems for embedded devices. It allows for easy configuration and management of packages, making it ideal for developing tailored solutions for the Beaglebone.
+The chosen build system for this project is [Buildroot](https://buildroot.org/). It's a powerful tool that simplifies the process of creating custom Linux systems for embedded devices. It allows for easy configuration and management of packages, making it ideal for developing tailored solutions for the Beaglebone.
 
 # Hardware Platform
 
-**[Sancloud Beaglebone Enhanced WiFi 1G](https://sancloud.com/beaglebone-enhanced-bbe/)**: The Sancloud Beaglebone is a versatile and robust hardware platform that supports various applications in embedded systems. It features a powerful processor, ample memory, and a range of connectivity options, making it suitable for developing complex projects. Its compatibility with Buildroot further enhances its usability for this project.
+I choose the [Sancloud Beaglebone Enhanced WiFi 1G](https://sancloud.com/beaglebone-enhanced-bbe/), is a versatile and robust hardware platform that supports various applications in embedded systems. It features a powerful processor, ample memory, and a range of connectivity options, making it suitable for developing complex projects. Its compatibility with Buildroot further enhances its usability for this project.
 
-- Hardware Specs:
+Hardware Specs:
 
 | Feature | Details |
 |----------|----------|
@@ -56,23 +68,24 @@ The main goal of this project it's provide a simple, quick and dirty way to depl
 
 # Open Source Projects Used
 
-* **[Free Bootstrap Admin Template](https://adminlte.io/themes/v3/index3.html)** (for web interface)
+[Free Bootstrap Admin Template](https://adminlte.io/themes/v3/index3.html) (for web interface)
 
 # Previously Discussed Content
 
-* [Setting up Buildroot for Hardware Builds](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
+[Setting up Buildroot for Hardware Builds](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
 
 # New Content
 
-In this project i will use a bootstrap
+I will use a bootstrap template for web interface
 
 # Shared Material
 
-I do not plan to reuse any coursework for completing this project.
+I will use the skills learned about buildroot.
 
 # Source Code Organization
 
-This project is hosted at [final-project-santanamobile](https://github.com/cu-ecen-aeld/final-project-santanamobile)
+* This project is hosted at [final-project-santanamobile](https://github.com/cu-ecen-aeld/final-project-santanamobile)
+* The web interface and extra files will be hosted at [this repository](https://github.com/santanamobile/final-project-assignment-santanamobile)
 
 ## Team project members:
 
