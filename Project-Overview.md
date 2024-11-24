@@ -2,7 +2,7 @@
 
 This page provide's an overview of **santanamobile** contribution to the AESD Final Project, i will call this project as **BeagleNAS**.
 
-The primary goal of this project is to deploy a simple NAS (Network Attached Storage) using an SanCloud BeagleBone with the buildroot. This project aims to enhance skills in embedded software development.
+The primary goal of this project is to deploy a simple NAS (Network Attached Storage) using an SanCloud BeagleBone Enhanced with the buildroot. This project aims to enhance skills in embedded software development.
 
 This NAS will support sharing USB Disks (pendrive, external HDD) with the filesystems bellow:
 
@@ -15,6 +15,10 @@ Sharing protocols:
 - SMB/CIFS
 - NFS
 - DLNA
+
+# Project Goal and Motivation
+
+The main goal of this project it's provide a simple, quick and dirty way to deploy a NAS with the Sancloud Beaglebone Enhanced.
 
 # Target Build System
 
@@ -57,10 +61,6 @@ Hardware Specs:
 | Software Compatibility | Debian, Android, Ubuntu, Cloud9 IDE on Node.js w/ Bonescript library and much more |
 
 ![Beaglebone Enhanced](images/sancloud-beaglebone-enhanced.png "Beaglebone Enhanced")
-
-# Project Goal and Motivation
-
-The main goal of this project it's provide a simple, quick and dirty way to deploy a NAS with the Sancloud Beaglebone Enhanced.
 
 # Diagram
 
