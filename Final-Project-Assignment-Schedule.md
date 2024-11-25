@@ -20,9 +20,16 @@ Please use these status icons for the status column:
 
 | Target Milestone | Status        | Owner            | Issue Link       |
 | ---------------- | ------------- | ---------------- | ---------------- |
-| Sprint 1 | :x:  | santanamobile | [Setup build environment](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/1) |
+| Sprint 1 | :x:  | santanamobile | [Setup build environment for SanCloud BeagleBone with buildroot](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/1) |
 | Sprint 1 | :x:  | santanamobile | [Add network support](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/2) |
+| Sprint 1 | :x:  | santanamobile | [Add webserver](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/3) |
 | Sprint 1 | :x:  | santanamobile | [Add network services](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/4) |
-| Sprint 2 | :x:  | santanamobile | [Add webserver](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/3) |
+| Sprint 1 | :x:  | santanamobile | [Add filesystem support to USB devices](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/6) |
+| Sprint 2 | :x:  | santanamobile | [Add support for network shares](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/7) |
+| Sprint 2 | :x:  | santanamobile | [Web interface](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/8) |
+| Sprint 2 | :x:  | santanamobile | [Web interface feature: Network Setup](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/9) |
+| Sprint 2 | :x:  | santanamobile | [Web interface feature: Date/Time Setup](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/10) |
+| Sprint 2 | :x:  | santanamobile | [Web interface feature: Network shares](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/11) |
+| Sprint 3 | :x:  | santanamobile | [Create the video demonstration](https://github.com/santanamobile/final-project-assignment-santanamobile/issues/5) |
 
 It's just me working in this project, so all the issues and Wiki pages will be created in this repository.
