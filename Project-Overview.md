@@ -84,8 +84,9 @@ I will use the skills learned about buildroot.
 
 # Source Code Organization
 
-* This project is hosted at [final-project-santanamobile](https://github.com/cu-ecen-aeld/final-project-santanamobile)
-* The web interface and extra files will be hosted at [this repository](https://github.com/santanamobile/final-project-assignment-santanamobile)
+This project is hosted at:
+* Build system [final-project-santanamobile](https://github.com/cu-ecen-aeld/final-project-santanamobile)
+* Source files [BeagleNAS](https://github.com/santanamobile/beaglenas)
 
 ## Team project members:
 
