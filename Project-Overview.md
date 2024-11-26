@@ -64,7 +64,7 @@ Hardware Specs:
 
 # Diagram
 
-**TODO**
+![Diagram](images/diagram.jpg "Diagram")
 
 # Open Source Projects Used
 
