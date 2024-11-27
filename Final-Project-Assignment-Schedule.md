@@ -24,7 +24,7 @@ Please use these status icons for the status column:
 | Sprint 1 | :heavy_check_mark:  | santanamobile | [Add network support](https://github.com/santanamobile/beaglenas/issues/2) |
 | Sprint 1 | :heavy_check_mark:  | santanamobile | [Add webserver](https://github.com/santanamobile/beaglenas/issues/3) |
 | Sprint 1 | :heavy_plus_sign:  | santanamobile | [Add network services](https://github.com/santanamobile/beaglenas/issues/4) |
-| Sprint 1 | :x:  | santanamobile | [Add filesystem support to USB devices](https://github.com/santanamobile/beaglenas/issues/6) |
+| Sprint 1 | :heavy_plus_sign:  | santanamobile | [Add filesystem support to USB devices](https://github.com/santanamobile/beaglenas/issues/6) |
 | Sprint 2 | :x:  | santanamobile | [Add support for network shares](https://github.com/santanamobile/beaglenas/issues/7) |
 | Sprint 2 | :x:  | santanamobile | [Web interface](https://github.com/santanamobile/beaglenas/issues/8) |
 | Sprint 2 | :x:  | santanamobile | [Web interface feature: Network Setup](https://github.com/santanamobile/beaglenas/issues/9) |
