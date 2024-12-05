@@ -26,10 +26,10 @@ Please use these status icons for the status column:
 | Sprint 1 | :heavy_check_mark:  | santanamobile | [Add network services](https://github.com/santanamobile/beaglenas/issues/4) |
 | Sprint 1 | :heavy_check_mark:  | santanamobile | [Add filesystem support to USB devices](https://github.com/santanamobile/beaglenas/issues/6) |
 | Sprint 2 | :heavy_check_mark:  | santanamobile | [Add support for network shares](https://github.com/santanamobile/beaglenas/issues/7) |
-| Sprint 2 | :heavy_plus_sign:  | santanamobile | [Web interface](https://github.com/santanamobile/beaglenas/issues/8) |
-| Sprint 2 | :x:  | santanamobile | [Web interface feature: Network Setup](https://github.com/santanamobile/beaglenas/issues/9) |
-| Sprint 2 | :x:  | santanamobile | [Web interface feature: Date/Time Setup](https://github.com/santanamobile/beaglenas/issues/10) |
-| Sprint 2 | :x:  | santanamobile | [Web interface feature: Network shares](https://github.com/santanamobile/beaglenas/issues/11) |
+| Sprint 2 | :heavy_check_mark:  | santanamobile | [Web interface](https://github.com/santanamobile/beaglenas/issues/8) |
+| Sprint 2 | :heavy_plus_sign:  | santanamobile | [Web interface feature: Network Setup](https://github.com/santanamobile/beaglenas/issues/9) |
+| Sprint 2 | :heavy_plus_sign:  | santanamobile | [Web interface feature: Date/Time Setup](https://github.com/santanamobile/beaglenas/issues/10) |
+| Sprint 2 | :heavy_plus_sign:  | santanamobile | [Web interface feature: Network shares](https://github.com/santanamobile/beaglenas/issues/11) |
 | Sprint 3 | :x:  | santanamobile | [Create the video demonstration](https://github.com/santanamobile/beaglenas/issues/5) |
 
 It's just me working in this project, so all the issues and Wiki pages will be created in this repository.
