@@ -2,7 +2,7 @@
 
 This page provide's an overview of **[santanamobile](https://github.com/santanamobile)** contribution to the AESD Final Project 
 
-# Video Outline
+## Video Outline
 
 * TODO: [Link to Video]
 
@@ -13,13 +13,13 @@ This video demonstrate:
 * Network Configuration
 * Shared folder
 
-# Challenges
+## Challenges
 
 My most difficult challenge when implementing this project were:
 
 * TODO
 
-# Lessons Learned
+## Lessons Learned
 
 The most important topics I learned from this project were:
 

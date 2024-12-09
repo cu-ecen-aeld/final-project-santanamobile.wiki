@@ -1,4 +1,4 @@
-This page is a final project related scheduling tasks
+# This page is a final project related scheduling tasks
 
 ## Helpful markdown links
 

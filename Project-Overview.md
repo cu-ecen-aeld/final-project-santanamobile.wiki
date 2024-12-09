@@ -16,15 +16,15 @@ Sharing protocols:
 - NFS
 - DLNA
 
-# Project Goal and Motivation
+## Project Goal and Motivation
 
 The main goal of this project it's provide a simple, quick and dirty way to deploy a NAS with the Sancloud Beaglebone Enhanced.
 
-# Target Build System
+## Target Build System
 
 The chosen build system for this project is [Buildroot](https://buildroot.org/). It's a powerful tool that simplifies the process of creating custom Linux systems for embedded devices. It allows for easy configuration and management of packages, making it ideal for developing tailored solutions for the Beaglebone.
 
-# Hardware Platform
+## Hardware Platform
 
 I choose the [Sancloud Beaglebone Enhanced WiFi 1G](https://sancloud.com/beaglebone-enhanced-bbe/), is a versatile and robust hardware platform that supports various applications in embedded systems. It features a powerful processor, ample memory, and a range of connectivity options, making it suitable for developing complex projects. Its compatibility with Buildroot further enhances its usability for this project.
 
@@ -62,36 +62,39 @@ Hardware Specs:
 
 ![Beaglebone Enhanced](images/sancloud-beaglebone-enhanced.png "Beaglebone Enhanced")
 
-# Diagram
+## Diagram
 
 ![Diagram](images/diagram.jpg "Diagram")
 
-# Open Source Projects Used
+BTW: actually the board design is for the beaglebone black. I can't found a diagram of Sancloud BeagleBone Enhanced.
+
+## Open Source Projects Used
 
 [Free Bootstrap Admin Template](https://adminlte.io/themes/v3/index3.html) (for web interface)
 
-# Previously Discussed Content
+## Previously Discussed Content
 
 [Setting up Buildroot for Hardware Builds](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Setting-up-Buildroot-for-Hardware-Builds)
 
-# New Content
+## New Content
 
 I will use a bootstrap template for web interface
 
-# Shared Material
+## Shared Material
 
 I will use the skills learned about buildroot.
 
-# Source Code Organization
+## Source Code Organization
 
 This project is hosted at:
-* Build system [final-project-santanamobile](https://github.com/cu-ecen-aeld/final-project-santanamobile)
-* Source files [BeagleNAS](https://github.com/santanamobile/beaglenas)
+
+- Build system [final-project-santanamobile](https://github.com/cu-ecen-aeld/final-project-santanamobile)
+- Source files [BeagleNAS](https://github.com/santanamobile/beaglenas)
 
 ## Team project members:
 
-* **[santanamobile](https://github.com/santanamobile)**: Scrum Master, Product Owner and Development Team
+- **[santanamobile](https://github.com/santanamobile)**: Scrum Master, Product Owner and Development Team
 
-# Schedule Page
+## Schedule Page
 
 Project schedule can be found [here](https://github.com/cu-ecen-aeld/final-project-santanamobile/wiki/Final-Project-Assignment-Schedule)
