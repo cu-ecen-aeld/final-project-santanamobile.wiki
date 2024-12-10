@@ -84,7 +84,6 @@ I had some insights in sprint 2, therefore i needed implement some other feature
 
 - The microsd card corrupted sometimes, so i decide to implement OverlayFS to minimize the problems.
 - In order to put a flask application in production mode, i had to implement a reverse proxy in nginx and ad a WSGI server, in this case i used gunicorn.
-- I definitely not a frontend guy, i'm struggling with HTML/CSS/JS development, but iḿ learning a lot in the process.
 
 ## Shared Material
 
