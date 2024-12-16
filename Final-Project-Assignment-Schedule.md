@@ -34,7 +34,7 @@ Please use these status icons for the status column:
 | Sprint 3 | :heavy_plus_sign:  | santanamobile | [Turn on/off network services](https://github.com/santanamobile/beaglenas/issues/13) |
 | Sprint 3 | :red_circle:  | santanamobile | [Add Feature: OverlayFS](https://github.com/santanamobile/beaglenas/issues/14) |
 | Sprint 3 | :heavy_check_mark:  | santanamobile | [Add Feature: BBE Sensors](https://github.com/santanamobile/beaglenas/issues/15) |
-| Sprint 3 | :heavy_plus_sign:  | santanamobile | [Add HTTPS support](https://github.com/santanamobile/beaglenas/issues/16) |
+| Sprint 3 | :heavy_check_mark:  | santanamobile | [Add HTTPS support](https://github.com/santanamobile/beaglenas/issues/16) |
 | Sprint 3 | :x:  | santanamobile | [Create the video demonstration](https://github.com/santanamobile/beaglenas/issues/5) |
 
 It's just me working in this project, so all the issues and Wiki pages will be created in this repository.
