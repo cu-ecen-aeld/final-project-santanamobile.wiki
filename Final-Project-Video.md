@@ -8,19 +8,23 @@ This page provide's an overview of **[santanamobile](https://github.com/santanam
 
 This video demonstrate:
 
-* First setup of NAS
+* Found te NAS on the network
 * Web interface access
-* Network Configuration
-* Shared folder
+* First setup of NAS
+* Network Services
+* USB Device sharing
 
 ## Challenges
 
 My most difficult challenge when implementing this project were:
 
-* TODO
+* Deal with OverlayFS
+* Develop/Adapt the AdminLTE web interface
 
 ## Lessons Learned
 
 The most important topics I learned from this project were:
 
-* TODO
+* Buildroot setup/development, sometimes it's necessary clean all the build and start over.
+* Improve my linux skills (networking, filesystems, services, python, nginx)
+* The development of the flask app was very interesting, i never develop something of this type before.

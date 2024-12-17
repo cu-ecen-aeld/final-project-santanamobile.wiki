@@ -32,7 +32,7 @@ Please use these status icons for the status column:
 | Sprint 2 | :heavy_check_mark:  | santanamobile | [Web interface feature: Network shares](https://github.com/santanamobile/beaglenas/issues/11) |
 | Sprint 3 | :heavy_check_mark:  | santanamobile | [Change web login with system user](https://github.com/santanamobile/beaglenas/issues/12) |
 | Sprint 3 | :heavy_check_mark:  | santanamobile | [Turn on/off network services](https://github.com/santanamobile/beaglenas/issues/13) |
-| Sprint 3 | :red_circle:  | santanamobile | [Add Feature: OverlayFS](https://github.com/santanamobile/beaglenas/issues/14) |
+| Sprint 3 | :heavy_check_mark:  | santanamobile | [Add Feature: OverlayFS](https://github.com/santanamobile/beaglenas/issues/14) |
 | Sprint 3 | :heavy_check_mark:  | santanamobile | [Add Feature: BBE Sensors](https://github.com/santanamobile/beaglenas/issues/15) |
 | Sprint 3 | :heavy_check_mark:  | santanamobile | [Add HTTPS support](https://github.com/santanamobile/beaglenas/issues/16) |
 
