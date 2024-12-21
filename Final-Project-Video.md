@@ -4,8 +4,9 @@ This page provide's an overview of **[santanamobile](https://github.com/santanam
 
 ## Video Outline
 
-BeagleNAS Demonstration
-[Google Drive Link - BeagleNAS](https://drive.google.com/file/d/1LpGVS4FMyM4E6DbBHUIDxjC_SbazD5WJ/view?usp=sharing)
+Youtube Video
+
+[BeagleNAS Demonstration](https://youtu.be/-9lXfvzhM0c)
 
 This video demonstrate:
 
