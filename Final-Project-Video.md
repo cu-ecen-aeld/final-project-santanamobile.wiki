@@ -4,15 +4,15 @@ This page provide's an overview of **[santanamobile](https://github.com/santanam
 
 ## Video Outline
 
-* TODO: [Link to Video]
+BeagleNAS Demonstration
+[Google Drive Link - BeagleNAS](https://drive.google.com/file/d/1LpGVS4FMyM4E6DbBHUIDxjC_SbazD5WJ/view?usp=sharing)
 
 This video demonstrate:
 
-* Found te NAS on the network
+* System boot/messages
+* Services Scan
 * Web interface access
-* First setup of NAS
-* Network Services
-* USB Device sharing
+* Menu Options Overview
 
 ## Challenges
 
@@ -20,6 +20,7 @@ My most difficult challenge when implementing this project were:
 
 * Deal with OverlayFS
 * Develop/Adapt the AdminLTE web interface
+* Frontend/Backend interaction
 
 ## Lessons Learned
 
